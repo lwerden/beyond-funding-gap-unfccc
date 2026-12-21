@@ -1,0 +1,11 @@
+{
+  "title": "Data and code for \"Beyond the funding gap\": UNFCCC COP decision report content analysis",
+  "upload_type": "dataset",
+  "description": "<p>Data and R code for the content analysis of UNFCCC COP decision reports in Löfqvist et al. (in review), \"Beyond the funding gap: enabling transformative change within climate and biodiversity finance policy\".</p><p>The release holds the metadata of the 90 decision reports analyzed (COP 1, 1995, to COP 30, 2025) with a link to each, the 291 sentences that contain \"USD\", our manual coding of these sentences (98 linked to a funding gap, pledge or financial flow), and two R scripts. See README.md.</p>",
+  "creators": [
+    {"name": "Werden, Leland", "affiliation": "Department of Environmental Systems Sciences, ETH Zurich"}
+  ],
+  "keywords": ["climate finance", "UNFCCC", "Conference of the Parties", "content analysis", "funding gap", "environmentally harmful subsidies"],
+  "license": "cc-by-4.0",
+  "access_right": "open"
+}
