@@ -1,0 +1,91 @@
+report_id,cop_session,year,convention,part,symbol,url,n_usd_sentences,note
+COP1_1995_UNFCCC_1,COP1,1995,UNFCCC,1,FCCC/CP/1995/7,https://docs.un.org/en/FCCC/CP/1995/7,0,
+COP2_1996_UNFCCC_1,COP2,1996,UNFCCC,1,FCCC/CP/1996/15/Add.1,https://docs.un.org/en/FCCC/CP/1996/15/Add.1,0,
+COP3_1997_UNFCCC_1,COP3,1997,UNFCCC,1,FCCC/CP/1997/7/Add.1,https://docs.un.org/en/FCCC/CP/1997/7/Add.1,0,
+COP4_1998_UNFCCC_1,COP4,1998,UNFCCC,1,FCCC/CP/1998/16/Add.1,https://docs.un.org/en/FCCC/CP/1998/16/Add.1,0,
+COP5_1999_UNFCCC_1,COP5,1999,UNFCCC,1,FCCC/CP/1999/6/Add.1,https://docs.un.org/en/FCCC/CP/1999/6/Add.1,0,
+COP6_2000_UNFCCC_1,COP6,2000,UNFCCC,1,FCCC/CP/2000/5/Add.2,https://docs.un.org/en/FCCC/CP/2000/5/Add.2,0,
+COP6-2_2001_UNFCCC_1,COP6-2,2001,UNFCCC,1,FCCC/CP/2001/5,https://docs.un.org/en/FCCC/CP/2001/5,0,
+COP7_2001_UNFCCC_1,COP7,2001,UNFCCC,1,FCCC/CP/2001/13/Add.1,https://docs.un.org/en/FCCC/CP/2001/13/Add.1,0,
+COP7_2001_UNFCCC_2,COP7,2001,UNFCCC,2,FCCC/CP/2001/13/Add.2,https://docs.un.org/en/FCCC/CP/2001/13/Add.2,0,
+COP7_2001_UNFCCC_3,COP7,2001,UNFCCC,3,FCCC/CP/2001/13/Add.3,https://docs.un.org/en/FCCC/CP/2001/13/Add.3,0,
+COP7_2001_UNFCCC_4,COP7,2001,UNFCCC,4,FCCC/CP/2001/13/Add.4,https://docs.un.org/en/FCCC/CP/2001/13/Add.4,0,
+COP8_2002_UNFCCC_1,COP8,2002,UNFCCC,1,FCCC/CP/2002/7/Add.1,https://docs.un.org/en/FCCC/CP/2002/7/Add.1,0,
+COP8_2002_UNFCCC_2,COP8,2002,UNFCCC,2,FCCC/CP/2002/7/Add.2,https://docs.un.org/en/FCCC/CP/2002/7/Add.2,0,
+COP8_2002_UNFCCC_3,COP8,2002,UNFCCC,3,FCCC/CP/2002/7/Add.3,https://docs.un.org/en/FCCC/CP/2002/7/Add.3,0,
+COP9_2003_UNFCCC_1,COP9,2003,UNFCCC,1,FCCC/CP/2003/6/Add.1,https://docs.un.org/en/FCCC/CP/2003/6/Add.1,0,
+COP9_2003_UNFCCC_2,COP9,2003,UNFCCC,2,FCCC/CP/2003/6/Add.2,https://docs.un.org/en/FCCC/CP/2003/6/Add.2,0,
+COP10_2004_UNFCCC_1,COP10,2004,UNFCCC,1,FCCC/CP/2004/10/Add.1,https://docs.un.org/en/FCCC/CP/2004/10/Add.1,1,
+COP10_2004_UNFCCC_2,COP10,2004,UNFCCC,2,FCCC/CP/2004/10/Add.2,https://docs.un.org/en/FCCC/CP/2004/10/Add.2,2,
+COP10_2004_UNFCCC_3,COP10,2004,UNFCCC,3,FCCC/CP/2004/10,https://docs.un.org/en/FCCC/CP/2004/10,3,
+COP11_2005_UNFCCC_1,COP11,2005,UNFCCC,1,FCCC/KP/CMP/2005/8/Add.1,https://docs.un.org/en/FCCC/KP/CMP/2005/8/Add.1,2,Decisions adopted under the Kyoto Protocol (CMP)
+COP11_2005_UNFCCC_2,COP11,2005,UNFCCC,2,FCCC/KP/CMP/2005/8/Add.2,https://docs.un.org/en/FCCC/KP/CMP/2005/8/Add.2,0,Decisions adopted under the Kyoto Protocol (CMP)
+COP11_2005_UNFCCC_3,COP11,2005,UNFCCC,3,FCCC/KP/CMP/2005/8/Add.3,https://docs.un.org/en/FCCC/KP/CMP/2005/8/Add.3,0,Decisions adopted under the Kyoto Protocol (CMP)
+COP11_2005_UNFCCC_4,COP11,2005,UNFCCC,4,FCCC/KP/CMP/2005/8/Add.4,https://docs.un.org/en/FCCC/KP/CMP/2005/8/Add.4,0,Decisions adopted under the Kyoto Protocol (CMP)
+COP11_2005_UNFCCC_5,COP11,2005,UNFCCC,5,FCCC/CP/2005/5/Add.1,https://docs.un.org/en/FCCC/CP/2005/5/Add.1,10,
+COP11_2005_UNFCCC_6,COP11,2005,UNFCCC,6,FCCC/CP/2005/5/Add.2,https://docs.un.org/en/FCCC/CP/2005/5/Add.2,0,
+COP12_2006_UNFCCC_1,COP12,2006,UNFCCC,1,FCCC/KP/CMP/2006/10/Add.1,https://docs.un.org/en/FCCC/KP/CMP/2006/10/Add.1,3,Decisions adopted under the Kyoto Protocol (CMP)
+COP12_2006_UNFCCC_2,COP12,2006,UNFCCC,2,FCCC/CP/2006/5/Add.1,https://docs.un.org/en/FCCC/CP/2006/5/Add.1,1,
+COP13_2007_UNFCCC_1,COP13,2007,UNFCCC,1,FCCC/KP/CMP/2007/9/Add.1,https://docs.un.org/en/FCCC/KP/CMP/2007/9/Add.1,0,Decisions adopted under the Kyoto Protocol (CMP)
+COP13_2007_UNFCCC_2,COP13,2007,UNFCCC,2,FCCC/CP/2007/6/Add.1,https://docs.un.org/en/FCCC/CP/2007/6/Add.1,9,
+COP14_2008_UNFCCC_1,COP14,2008,UNFCCC,1,FCCC/KP/CMP/2008/11/Add.2,https://docs.un.org/en/FCCC/KP/CMP/2008/11/Add.2,0,Decisions adopted under the Kyoto Protocol (CMP)
+COP14_2008_UNFCCC_2,COP14,2008,UNFCCC,2,FCCC/KP/CMP/2008/11/Add.1,https://docs.un.org/en/FCCC/KP/CMP/2008/11/Add.1,0,Decisions adopted under the Kyoto Protocol (CMP)
+COP14_2008_UNFCCC_3,COP14,2008,UNFCCC,3,FCCC/CP/2008/7/Add.1,https://docs.un.org/en/FCCC/CP/2008/7/Add.1,1,
+COP15_2009_UNFCCC_1,COP15,2009,UNFCCC,1,FCCC/CP/2009/11/Add.1,https://docs.un.org/en/FCCC/CP/2009/11/Add.1,7,
+COP16_2010_UNFCCC_1,COP16,2010,UNFCCC,1,FCCC/KP/CMP/2010/12/Add.1,https://docs.un.org/en/FCCC/KP/CMP/2010/12/Add.1,0,Decisions adopted under the Kyoto Protocol (CMP)
+COP16_2010_UNFCCC_2,COP16,2010,UNFCCC,2,FCCC/CP/2010/7/Add.1,https://docs.un.org/en/FCCC/CP/2010/7/Add.1,2,
+COP16_2010_UNFCCC_3,COP16,2010,UNFCCC,3,FCCC/CP/2010/7/Add.2,https://docs.un.org/en/FCCC/CP/2010/7/Add.2,0,
+COP17_2011_UNFCCC_1,COP17,2011,UNFCCC,1,FCCC/KP/CMP/2011/10/Add.1,https://docs.un.org/en/FCCC/KP/CMP/2011/10/Add.1,0,Decisions adopted under the Kyoto Protocol (CMP)
+COP17_2011_UNFCCC_2,COP17,2011,UNFCCC,2,FCCC/KP/CMP/2011/10/Add.2,https://docs.un.org/en/FCCC/KP/CMP/2011/10/Add.2,2,Decisions adopted under the Kyoto Protocol (CMP)
+COP17_2011_UNFCCC_3,COP17,2011,UNFCCC,3,FCCC/CP/2011/9/Add.1,https://docs.un.org/en/FCCC/CP/2011/9/Add.1,3,
+COP17_2011_UNFCCC_4,COP17,2011,UNFCCC,4,FCCC/CP/2011/9/Add.2,https://docs.un.org/en/FCCC/CP/2011/9/Add.2,0,
+COP18_2012_UNFCCC_1,COP18,2012,UNFCCC,1,FCCC/CP/2012/8/Add.1,https://docs.un.org/en/FCCC/CP/2012/8/Add.1,8,
+COP18_2012_UNFCCC_2,COP18,2012,UNFCCC,2,FCCC/CP/2012/8/Add.2,https://docs.un.org/en/FCCC/CP/2012/8/Add.2,0,
+COP18_2012_UNFCCC_3,COP18,2012,UNFCCC,3,FCCC/CP/2012/8/Add.3,https://docs.un.org/en/FCCC/CP/2012/8/Add.3,3,
+COP19_2013_UNFCCC_1,COP19,2013,UNFCCC,1,FCCC/CP/2013/10/Add.1,https://docs.un.org/en/FCCC/CP/2013/10/Add.1,3,
+COP19_2013_UNFCCC_2,COP19,2013,UNFCCC,2,FCCC/CP/2013/10/Add.2/Rev.1,https://docs.un.org/en/FCCC/CP/2013/10/Add.2/Rev.1,0,
+COP19_2013_UNFCCC_3,COP19,2013,UNFCCC,3,FCCC/CP/2013/10/Add.3,https://docs.un.org/en/FCCC/CP/2013/10/Add.3,0,
+COP20_2014_UNFCCC_1,COP20,2014,UNFCCC,1,FCCC/CP/2014/10/Add.1,https://docs.un.org/en/FCCC/CP/2014/10/Add.1,2,
+COP20_2014_UNFCCC_2,COP20,2014,UNFCCC,2,FCCC/CP/2014/10/Add.2,https://docs.un.org/en/FCCC/CP/2014/10/Add.2,23,
+COP20_2014_UNFCCC_3,COP20,2014,UNFCCC,3,FCCC/CP/2014/10/Add.3,https://docs.un.org/en/FCCC/CP/2014/10/Add.3,0,
+COP21_2015_UNFCCC_1,COP21,2015,UNFCCC,1,FCCC/CP/2015/10/Add.1,https://docs.un.org/en/FCCC/CP/2015/10/Add.1,2,
+COP21_2015_UNFCCC_2,COP21,2015,UNFCCC,2,FCCC/CP/2015/10/Add.2,https://docs.un.org/en/FCCC/CP/2015/10/Add.2,10,
+COP21_2015_UNFCCC_3,COP21,2015,UNFCCC,3,FCCC/CP/2015/10/Add.3,https://docs.un.org/en/FCCC/CP/2015/10/Add.3,1,
+COP22_2016_UNFCCC_1,COP22,2016,UNFCCC,1,FCCC/CP/2016/10/Add.1,https://docs.un.org/en/FCCC/CP/2016/10/Add.1,19,
+COP22_2016_UNFCCC_2,COP22,2016,UNFCCC,2,FCCC/CP/2016/10/Add.2,https://docs.un.org/en/FCCC/CP/2016/10/Add.2,0,
+COP23_2017_UNFCCC_1,COP23,2017,UNFCCC,1,FCCC/CP/2017/L.13,https://docs.un.org/en/FCCC/CP/2017/L.13,1,
+COP23_2017_UNFCCC_2,COP23,2017,UNFCCC,2,FCCC/CP/2017/11/Add.1,https://docs.un.org/en/FCCC/CP/2017/11/Add.1,5,
+COP23_2017_UNFCCC_3,COP23,2017,UNFCCC,3,FCCC/CP/2017/11/Add.2,https://docs.un.org/en/FCCC/CP/2017/11/Add.2,0,
+COP24_2018_UNFCCC_1,COP24,2018,UNFCCC,1,FCCC/CP/2018/10/Add.1,https://docs.un.org/en/FCCC/CP/2018/10/Add.1,23,
+COP24_2018_UNFCCC_2,COP24,2018,UNFCCC,2,FCCC/CP/2018/10/Add.2,https://docs.un.org/en/FCCC/CP/2018/10/Add.2,0,
+COP25_2019_UNFCCC_1,COP25,2019,UNFCCC,1,FCCC/CP/2019/13/Add.1,https://docs.un.org/en/FCCC/CP/2019/13/Add.1,4,
+COP25_2019_UNFCCC_2,COP25,2019,UNFCCC,2,FCCC/CP/2019/13/Add.2,https://docs.un.org/en/FCCC/CP/2019/13/Add.2,3,
+COP26_2021_UNFCCC_1,COP26,2021,UNFCCC,1,FCCC/CP/2021/12/Add.1,https://docs.un.org/en/FCCC/CP/2021/12/Add.1,54,
+COP26_2021_UNFCCC_2,COP26,2021,UNFCCC,2,FCCC/CP/2021/12/Add.2,https://docs.un.org/en/FCCC/CP/2021/12/Add.2,0,
+COP27_2022_UNFCCC_1,COP27,2022,UNFCCC,1,FCCC/CP/2022/10/Add.1,https://docs.un.org/en/FCCC/CP/2022/10/Add.1,6,
+COP27_2022_UNFCCC_2,COP27,2022,UNFCCC,2,FCCC/CP/2022/10/Add.2,https://docs.un.org/en/FCCC/CP/2022/10/Add.2,49,
+COP27_2022_UNFCCC_3,COP27,2022,UNFCCC,3,FCCC/CP/2022/10/Add.3,https://docs.un.org/en/FCCC/CP/2022/10/Add.3,0,
+COP28_2023_UNFCCC_1,COP28,2023,UNFCCC,1,FCCC/CP/2023/11/Add.1,https://docs.un.org/en/FCCC/CP/2023/11/Add.1,12,
+COP28_2023_UNFCCC_2,COP28,2023,UNFCCC,2,FCCC/CP/2023/11/Add.2,https://docs.un.org/en/FCCC/CP/2023/11/Add.2,0,
+COP29_2024_UNFCCC_1,COP29,2024,UNFCCC,1,FCCC/CP/2024/11/Add.1,https://docs.un.org/en/FCCC/CP/2024/11/Add.1,10,
+COP29_2024_UNFCCC_2,COP29,2024,UNFCCC,2,FCCC/CP/2024/11/Add.2,https://docs.un.org/en/FCCC/CP/2024/11/Add.2,0,
+COP30_2025_UNFCCC_10,COP30,2025,UNFCCC,10,FCCC/CP/2025/12/Add.2,https://docs.un.org/en/FCCC/CP/2025/12/Add.2,0,Analyzed as a draft (advance unedited) decision; symbol and url give the final report of 30 March 2026
+COP30_2025_UNFCCC_11,COP30,2025,UNFCCC,11,FCCC/CP/2025/12/Add.2,https://docs.un.org/en/FCCC/CP/2025/12/Add.2,0,Analyzed as a draft (advance unedited) decision; symbol and url give the final report of 30 March 2026
+COP30_2025_UNFCCC_12,COP30,2025,UNFCCC,12,FCCC/CP/2025/12/Add.1,https://docs.un.org/en/FCCC/CP/2025/12/Add.1,0,Analyzed as a draft (advance unedited) decision; symbol and url give the final report of 30 March 2026
+COP30_2025_UNFCCC_14,COP30,2025,UNFCCC,14,FCCC/CP/2025/12/Add.1,https://docs.un.org/en/FCCC/CP/2025/12/Add.1,0,Analyzed as a draft (advance unedited) decision; symbol and url give the final report of 30 March 2026
+COP30_2025_UNFCCC_17a,COP30,2025,UNFCCC,17a,FCCC/CP/2025/12/Add.2,https://docs.un.org/en/FCCC/CP/2025/12/Add.2,0,Analyzed as a draft (advance unedited) decision; symbol and url give the final report of 30 March 2026
+COP30_2025_UNFCCC_2f,COP30,2025,UNFCCC,2f,FCCC/CP/2025/12/Add.2,https://docs.un.org/en/FCCC/CP/2025/12/Add.2,0,Analyzed as a draft (advance unedited) decision; symbol and url give the final report of 30 March 2026
+COP30_2025_UNFCCC_2g,COP30,2025,UNFCCC,2g,FCCC/CP/2025/12/Add.2,https://docs.un.org/en/FCCC/CP/2025/12/Add.2,0,Analyzed as a draft (advance unedited) decision; symbol and url give the final report of 30 March 2026
+COP30_2025_UNFCCC_3b,COP30,2025,UNFCCC,3b,FCCC/CP/2025/12/Add.2,https://docs.un.org/en/FCCC/CP/2025/12/Add.2,0,Analyzed as a draft (advance unedited) decision; symbol and url give the final report of 30 March 2026
+COP30_2025_UNFCCC_5,COP30,2025,UNFCCC,5,FCCC/CP/2025/12/Add.1,https://docs.un.org/en/FCCC/CP/2025/12/Add.1,0,Analyzed as a draft (advance unedited) decision; symbol and url give the final report of 30 March 2026
+COP30_2025_UNFCCC_6c,COP30,2025,UNFCCC,6c,FCCC/CP/2025/12/Add.1,https://docs.un.org/en/FCCC/CP/2025/12/Add.1,2,Analyzed as a draft (advance unedited) decision; symbol and url give the final report of 30 March 2026
+COP30_2025_UNFCCC_7,COP30,2025,UNFCCC,7,FCCC/CP/2025/12/Add.2,https://docs.un.org/en/FCCC/CP/2025/12/Add.2,0,Analyzed as a draft (advance unedited) decision; symbol and url give the final report of 30 March 2026
+COP30_2025_UNFCCC_7b,COP30,2025,UNFCCC,7b,FCCC/CP/2025/12/Add.2,https://docs.un.org/en/FCCC/CP/2025/12/Add.2,0,Analyzed as a draft (advance unedited) decision; symbol and url give the final report of 30 March 2026
+COP30_2025_UNFCCC_7c,COP30,2025,UNFCCC,7c,FCCC/CP/2025/12/Add.2,https://docs.un.org/en/FCCC/CP/2025/12/Add.2,0,Analyzed as a draft (advance unedited) decision; symbol and url give the final report of 30 March 2026
+COP30_2025_UNFCCC_8b,COP30,2025,UNFCCC,8b,FCCC/CP/2025/12/Add.1,https://docs.un.org/en/FCCC/CP/2025/12/Add.1,3,Analyzed as a draft (advance unedited) decision; symbol and url give the final report of 30 March 2026
+COP30_2025_UNFCCC_8c,COP30,2025,UNFCCC,8c,FCCC/CP/2025/12/Add.1,https://docs.un.org/en/FCCC/CP/2025/12/Add.1,1,Analyzed as a draft (advance unedited) decision; symbol and url give the final report of 30 March 2026
+COP30_2025_UNFCCC_8d,COP30,2025,UNFCCC,8d,FCCC/CP/2025/12/Add.1,https://docs.un.org/en/FCCC/CP/2025/12/Add.1,0,Analyzed as a draft (advance unedited) decision; symbol and url give the final report of 30 March 2026
+COP30_2025_UNFCCC_8e,COP30,2025,UNFCCC,8e,FCCC/CP/2025/12/Add.1,https://docs.un.org/en/FCCC/CP/2025/12/Add.1,1,Analyzed as a draft (advance unedited) decision; symbol and url give the final report of 30 March 2026
+COP30_2025_UNFCCC_8f,COP30,2025,UNFCCC,8f,FCCC/CP/2025/12/Add.1,https://docs.un.org/en/FCCC/CP/2025/12/Add.1,0,Analyzed as a draft (advance unedited) decision; symbol and url give the final report of 30 March 2026
+COP30_2025_UNFCCC_9c,COP30,2025,UNFCCC,9c,FCCC/CP/2025/12/Add.1,https://docs.un.org/en/FCCC/CP/2025/12/Add.1,0,Analyzed as a draft (advance unedited) decision; symbol and url give the final report of 30 March 2026
+COP30_2025_UNFCCC_resolution,COP30,2025,UNFCCC,resolution,FCCC/CP/2025/12/Add.2,https://docs.un.org/en/FCCC/CP/2025/12/Add.2,0,Analyzed as a draft (advance unedited) decision; symbol and url give the final report of 30 March 2026

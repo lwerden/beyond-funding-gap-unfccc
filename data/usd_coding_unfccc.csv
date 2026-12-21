@@ -1,0 +1,292 @@
+row_id,cop_session,year,relevant,category,category_other,amount_usd,yearly,reference_year,policy_instrument,financial_pressure,subsidies,fund_name,note
+1,COP10,2004,no,,,,,,,,,,
+2,COP10,2004,no,,,,,,,,,,
+3,COP10,2004,no,,,,,,,,,,
+4,COP10,2004,no,,,,,,,,,,States how much the GEF has funded to date.
+5,COP10,2004,no,,,,,,,,,,
+6,COP10,2004,yes,pledge (total),,34600000,other,2004,no,no,no,SCCF (Special Climate Change Fund),SCCF = Special Climate Change Fund.
+7,COP11,2005,no,,,,,,,,,,
+8,COP11,2005,no,,,,,,,,,,
+9,COP11,2005,no,,,,,,,,,,
+10,COP11,2005,no,,,,,,,,,,
+11,COP11,2005,no,,,,,,,,,,
+12,COP11,2005,no,,,,,,,,,,
+13,COP11,2005,no,,,,,,,,,,
+14,COP11,2005,no,,,,,,,,,,
+15,COP11,2005,no,,,,,,,,,,
+16,COP11,2005,no,,,,,,,,,,
+17,COP11,2005,no,,,,,,,,,,
+18,COP11,2005,no,,,,,,,,,,
+19,COP12,2006,no,,,,,,,,,,
+20,COP12,2006,no,,,,,,,,,,
+21,COP12,2006,no,,,,,,,,,,
+22,COP12,2006,yes,pledge (total),,60000000,total,2006,no,no,no,Special Climate Change Fund (SCCF),
+23,COP13,2007,no,,,,,,,,,,
+24,COP13,2007,no,,,,,,,,,,
+25,COP13,2007,no,,,,,,,,,,
+26,COP13,2007,no,,,,,,,,,,
+27,COP13,2007,no,,,,,,,,,,
+28,COP13,2007,no,,,,,,,,,,
+29,COP13,2007,no,,,,,,,,,,
+30,COP13,2007,no,,,,,,,,,,
+31,COP13,2007,no,,,,,,,,,,
+32,COP14,2008,no,,,,,,,,,,
+33,COP15,2009,yes,pledge (total),,30000000000,total,2010-2012,no,no,no,,More specific language than in earlier years.
+34,COP15,2009,yes,pledge (total),,100000000000,yearly,2020,no,no,no,,More specific language than in earlier years.
+35,COP15,2009,no,,,,,,,,,,
+36,COP15,2009,no,,,,,,,,,,
+37,COP15,2009,no,,,,,,,,,,
+38,COP15,2009,no,,,,,,,,,,
+39,COP15,2009,no,,,,,,,,,,Table of small expenses for COP activities; not about funding.
+40,COP16,2010,yes,pledge (total),,30000000000,total,2010-2012,no,no,no,,Same goal as the 2009 pledge; no update.
+41,COP16,2010,yes,pledge (total),,100000000000,yearly,2020,no,no,no,,Mentions the Bali Action Plan.
+42,COP17,2011,no,,,,,,,,,,From a Kyoto Protocol (CMP) report; not counted.
+43,COP17,2011,no,,,,,,,,,,From a Kyoto Protocol (CMP) report; not counted.
+44,COP17,2011,yes,pledge (total),,100000000000,yearly,2020,no,no,no,,Same goal as 2009 and 2010; no mention of progress.
+45,COP17,2011,no,,,,,,,,,,Same text as row 46; not counted.
+46,COP17,2011,no,,,,,,,,,,Same text as row 45; not counted.
+47,COP18,2012,yes,pledge (total),,100000000000,yearly,2020,no,no,no,,Same goal as earlier years; unchanged since 2009.
+48,COP18,2012,no,,,,,,,,,,Repeats row 47; counted there.
+49,COP18,2012,no,,,,,,,,,,Repeats row 47; counted there.
+50,COP18,2012,no,,,,,,,,,,Repeats row 47; counted there.
+51,COP18,2012,no,,,,,,,,,,Repeats row 47; counted there.
+52,COP18,2012,yes,pledge (realized),,4298000,total,2012,no,no,no,Green Climate Fund Trust Fund,Contribution to the GCF trust fund; the next row covers only administrative costs.
+53,COP18,2012,no,,,,,,,,,,GCF administrative budget; not about funding.
+54,COP18,2012,no,,,,,,,,,,
+55,COP18,2012,no,,,,,,,,,,
+56,COP18,2012,no,,,,,,,,,,Blank reporting table.
+57,COP18,2012,no,,,,,,,,,,Blank reporting table.
+58,COP19,2013,yes,pledge (total),,100000000000,yearly,2020,no,no,no,,Same goal as the 2009 to 2012 pledges.
+59,COP19,2013,yes,pledge (realized),,100000000,total,2013,no,no,no,Adaptation Fund,Contributions to the Adaptation Fund in 2013 met the Board's fundraising goal of USD 100 million.
+60,COP19,2013,no,,,,,,,,,,Repeats row 58; counted there.
+61,COP20,2014,yes,pledge (total),,50000000000,yearly,2020-2025,no,no,no,,
+62,COP20,2014,no,,,,,,,,,,Repeats row 63; counted there.
+63,COP20,2014,yes,pledge (total),,100000000000,yearly,2020,no,no,no,,
+64,COP20,2014,yes,pledge (realized),,10200000000,total,2014,no,no,no,Green Climate Fund,
+65,COP20,2014,yes,pledge (realized),,4500000000,total,2014,no,no,no,GEF,
+66,COP20,2014,yes,pledge (total),,4430000000,total,2018,no,no,no,GEF,
+67,COP20,2014,no,,,,,,,,,,Repeats row 66; counted there.
+68,COP20,2014,no,,,,,,,,,,Same topic as row 66; counted there.
+69,COP20,2014,no,,,,,,,,,,Same topic as row 66; counted there.
+70,COP20,2014,yes,pledge (total),,"900000000; 344,000,000",total,2014,no,no,no,Least Developed Countries Fund (LDCF); Special Climate Change Fund (SCCF),Two funds in one passage.
+71,COP20,2014,no,,,,,,,,,,
+72,COP20,2014,yes,total gap,,800000000,total,2018,no,no,no,Least Developed Countries Fund (LDCF); GEF,The need is given as USD 700 to 900 million; the midpoint (USD 800 million) was used.
+73,COP20,2014,no,,,,,,,,,,Repeats row 72; counted there.
+74,COP20,2014,yes,total gap,,450000000,total,2018,no,no,no,Special Climate Change Fund (SCCF); GEF,The need is given as USD 400 to 500 million; the midpoint (USD 450 million) was used.
+75,COP20,2014,no,,,,,,,,,,
+76,COP20,2014,no,,,,,,,,,,About disbursement of funds.
+77,COP20,2014,no,,,,,,,,,,
+78,COP20,2014,yes,pledge (realized),,3100000000,total,2013,no,no,no,GEF,
+79,COP20,2014,no,,,,,,,,,,Spending on LDCF projects within the GEF; not about funding.
+80,COP20,2014,no,,,,,,,,,,Spending on SCCF projects within the GEF; not about funding.
+81,COP20,2014,no,,,,,,,,,,Refers to past GEF-5 activities.
+82,COP20,2014,yes,pledge (realized),,400000000000,total,2013,no,no,no,clean development mechanism (CDM) ,"Countries' own investment within their borders under the Clean Development Mechanism; a borderline case, counted."
+83,COP20,2014,yes,pledge (realized),,5500000000,total,2014,no,no,no,Clean Technology Fund (of the Climate Investment Funds (CIFs)) - world bank run,
+84,COP20,2014,yes,pledge (realized),,232000000,total,2014,no,no,no,Adaptation Fund (AF),
+85,COP20,2014,yes,pledge (total),,1300000000,total,2014,no,no,no,Pilot Program for Climate Resilience (PPCR),
+86,COP21,2015,yes,pledge (total),,100000000000,yearly,"2020, extended to 2025",no,no,no,"including financial contributions made to the Green Climate Fund, the Least Developed Countries Fund and the Adaptation Fund","First passage with specific detail on how the goal is to be met, and the first to extend the USD 100 billion goal to 2025."
+87,COP21,2015,no,,,,,,,,,,Repeats row 86; counted there.
+88,COP21,2015,no,,,,,,,,,,Repeats row 86; counted there.
+89,COP21,2015,yes,pledge (realized),,168000000,total,2015,no,no,no,Green Climate Fund,
+90,COP21,2015,yes,pledge (total),,2500000000,yearly,2016 (all in one year),no,no,no,Green Climate Fund,
+91,COP21,2015,no,,,,,,,,,,Part of the total in row 90; counted there.
+92,COP21,2015,no,,,,,,,,,,
+93,COP21,2015,no,,,,,,,,,,
+94,COP21,2015,no,,,,,,,,,,
+95,COP21,2015,no,,,,,,,,,,
+96,COP21,2015,no,,,,,,,,,,
+97,COP21,2015,no,,,,,,,,,,
+98,COP21,2015,no,,,,,,,,,,
+99,COP22,2016,no,,,,,,,,,,"USD 3 million per country from the GCF is part of the overall GCF budget; not counted, to avoid double counting."
+100,COP22,2016,yes,pledge (total),,100000000000,yearly,2020,no,no,no,,The USD 100 billion goal by 2020 continues.
+101,COP22,2016,yes,flows,,26000000000,yearly,2013-2014,no,no,no,,
+102,COP22,2016,yes,flows,,2200000000,yearly,2013-2014,no,no,no,,
+103,COP22,2016,yes,flows,,23250000000,yearly,2013-2014,no,no,no,,Reported by multilateral development banks; not a named fund.
+104,COP22,2016,no,,,,,,,,,,Repeats row 103; counted there.
+105,COP22,2016,no,,,,,,,,,,Repeats row 103; counted there.
+106,COP22,2016,no,,,,,,,,,,Part of the total in row 101; counted there.
+107,COP22,2016,no,,,,,,,,,,Part of the total in row 101; counted there.
+108,COP22,2016,no,,,,,,,,,,Part of the total in row 101; counted there.
+109,COP22,2016,no,,,,,,,,,,Uses the estimate in row 116; counted there.
+110,COP22,2016,no,,,,,,,,,,Uses the estimate in row 116; counted there.
+111,COP22,2016,yes,flows,,192000000000,yearly,2014,no,no,no,,
+112,COP22,2016,no,,,,,,,,,,Repeats row 111; counted there.
+113,COP22,2016,yes,flows,,USD 5.9-9.1 billion for 2013; USD 7.2-11.7 billion for 2014,yearly,2013-2014,no,no,no,,
+114,COP22,2016,no,,,,,,,,,,
+115,COP22,2016,no,,,,,,,,,,
+116,COP22,2016,yes,flows,,714000000000,yearly,2013-2014,no,no,no,,
+117,COP22,2016,yes,pledge (realized),,1170000000,total,2016,no,no,no,GCF,
+118,COP23,2017,yes,pledge (total),,100000000000,yearly,2020,no,no,no,,The USD 100 billion goal continues.
+119,COP23,2017,no,,,,,,,,,,Repeats row 118; counted there.
+120,COP23,2017,no,,,,,,,,,,Repeats row 118; counted there.
+121,COP23,2017,no,,,,,,,,,,Repeats row 118; counted there.
+122,COP23,2017,no,,,,,,,,,,Repeats row 118; counted there.
+123,COP23,2017,yes,pledge (realized),,3191800000,total,2017,no,no,no,GCF,
+124,COP24,2018,yes,pledge (total),,100000000000,yearly,2020,no,no,no,,The USD 100 billion goal continues.
+125,COP24,2018,no,,,,,,,,,,Repeats row 124; counted there.
+126,COP24,2018,no,,,,,,,,,,Repeats row 124; counted there.
+127,COP24,2018,yes,flows,,681000000000,yearly,2016,no,no,no,,The report also breaks these flows down into public and private finance.
+128,COP24,2018,yes,flows,,584000000000,yearly,2014,no,no,no,,See the note on row 127.
+129,COP24,2018,no,,,,,,,,,,Breakdown of the total flows reported; not counted.
+130,COP24,2018,no,,,,,,,,,,Breakdown of the total flows reported; not counted.
+131,COP24,2018,yes,pledge (realized),,2400000000,yearly,2016,no,no,no,GCF,
+132,COP24,2018,yes,pledge (realized),,25500000000,yearly,2016,no,no,no,,
+133,COP24,2018,no,,,,,,,,,,Part of the total in row 132; counted there.
+134,COP24,2018,yes,pledge (realized),,21700000000,total,2012-2015 (4 yrs),no,no,no,,
+135,COP24,2018,yes,pledge (realized),,15700000000,total,2016,no,no,no,,
+136,COP24,2018,no,,,,,,,,,,Part of renewable energy flows; not counted.
+137,COP24,2018,no,,,,,,,,,,Part of renewable energy flows; not counted.
+138,COP24,2018,yes,flows,,67000000000,total,2015-2016,no,no,no,,
+139,COP24,2018,no,,,,,,,,,,Repeats row 138; counted there.
+140,COP24,2018,no,,,,,,,,,,Unofficial figures and part of reported flows; not counted.
+141,COP24,2018,no,,,,,,,,,,Part of the total in row 138; counted there.
+142,COP24,2018,no,,,,,,,,,,Part of the total in row 138; counted there.
+143,COP24,2018,no,,,,,,,,,,Part of the total in row 138; counted there.
+144,COP24,2018,yes,pledge (realized),,5500000000,total,2018,no,no,no,GCF,
+145,COP24,2018,yes,pledge (realized),,81000000,yearly,2018,no,no,no,Least Developed Countries Fund,
+146,COP24,2018,no,,,,,,,,,,Repeats row 145; counted there.
+147,COP25,2019,yes,pledge (total),,100000000000,yearly,2020,no,no,no,,The USD 100 billion goal continues.
+148,COP25,2019,no,,,,,,,,,,
+149,COP25,2019,no,,,,,,,,,,
+150,COP25,2019,no,,,,,,,,,,
+151,COP25,2019,yes,pledge (realized),,5600000000,total,2019,no,no,no,GCF,
+152,COP25,2019,yes,pledge (total),,9660000000,total,2019,no,no,no,GCF,
+153,COP25,2019,no,,,,,,,,,,
+154,COP26,2021,no,,,,,,,,,,
+155,COP26,2021,yes,pledge (total),,100000000000,yearly,2020,no,no,no,,
+156,COP26,2021,no,,,,,,,,,,Repeats row 155; counted there.
+157,COP26,2021,no,,,,,,,,,,Repeats row 155; counted there.
+158,COP26,2021,yes,pledge (total),,961300000,total,2021,no,no,no,Adaptation Fund & Least Developed Countries Fund,Pledges to several funds given as one total.
+159,COP26,2021,no,,,,,,,,,,Repeats row 155; counted there.
+160,COP26,2021,no,,,,,,,,,,Repeats row 155; counted there.
+161,COP26,2021,no,,,,,,,,,,Repeats row 155; counted there.
+162,COP26,2021,no,,,,,,,,,,Repeats row 155; counted there.
+163,COP26,2021,no,,,,,,,,,,Repeats row 155; counted there.
+164,COP26,2021,yes,flows,,48700000000,yearly,2017-2018,no,no,no,,Also reports USD 2.2 billion and USD 3.1 billion approved by UNFCCC and multilateral climate funds in 2017 and 2018.
+165,COP26,2021,no,,,,,,,,,,Assets of banks and investors with net-zero pledges; not a pledge or flow.
+166,COP26,2021,yes,total gap,,5.8-5.9 trillion,total,2030,no,no,no,,Notes that for 89 percent of costed needs no source of finance was given; rows 192 to 204 break these needs down.
+167,COP26,2021,no,,,,,,,,,,Repeats row 155; counted there.
+168,COP26,2021,yes,flows,,86600000000,total,2017-2018,no,no,no,,
+169,COP26,2021,yes,flows,,775000000000,yearly,2017-2018,no,no,no,,
+170,COP26,2021,no,,,,,,,,,,Repeats row 169; counted there.
+171,COP26,2021,yes,pledge (realized),,48700000000,yearly,2017-2018,no,no,no,,
+172,COP26,2021,no,,,,,,,,,,Part of the total in row 171; counted there.
+173,COP26,2021,no,,,,,,,,,,Part of the total in row 171; counted there.
+174,COP26,2021,no,,,,,,,,,,Part of the total in row 171; counted there.
+175,COP26,2021,yes,pledge (realized),,2700000000,yearly,2017-2018,no,no,no,UNFCCC funds and multilateral climate funds approved,
+176,COP26,2021,yes,pledge (realized),,4100000000,total,2018,no,no,no,GEF,GEF funding pledges decline over time.
+177,COP26,2021,no,,,,,,,,,,Repeats row 176; counted there.
+178,COP26,2021,no,,,,,,,,,,Repeats row 176; counted there.
+179,COP26,2021,yes,pledge (realized),,36600000000,yearly,2017-2018,no,no,no,MDBs,Reported by multilateral development banks; not a named fund.
+180,COP26,2021,no,,,,,,,,,,Repeats row 179; counted there.
+181,COP26,2021,no,,,,,,,,,,Repeats row 179; counted there.
+182,COP26,2021,yes,flows,,14600000000,yearly,2018,no,no,no,,
+183,COP26,2021,no,,,,,,,,,,
+184,COP26,2021,yes,flows,,18200000000,yearly,2018,no,no,no,,
+185,COP26,2021,no,,,,,,,,,,
+186,COP26,2021,no,,,,,,,,,,
+187,COP26,2021,no,,,,,,,,,,
+188,COP26,2021,yes,other,investments with deforestation risk ,43800000000,yearly,2017-2018,no,no,no,,Investments with deforestation risk (USD 43.8 billion); the two subsidy amounts in this passage are coded in rows 189 and 190.
+189,COP26,2021,yes,other,fossil fuel subsidies,472000000000,yearly,2018,no,no,yes,,Harmful subsidies: fossil fuel subsidies of USD 472 billion (2018).
+190,COP26,2021,yes,other,agricultural subsidies,619000000000,yearly,2017-2019,no,no,yes,,Harmful subsidies: agriculture subsidies of USD 619 billion per year (2017 to 2019).
+191,COP26,2021,no,,,,,,,,,,Responsible investment and net-zero pledges; no amount pledged.
+192,COP26,2021,no,,,,,,,,,,Repeats row 166; counted there.
+193,COP26,2021,no,,,,,,,,,,Repeats row 166; counted there.
+194,COP26,2021,no,,,,,,,,,,Same topic as row 166; counted there.
+195,COP26,2021,no,,,,,,,,,,Same topic as row 166; counted there.
+196,COP26,2021,no,,,,,,,,,,Same topic as row 166; counted there.
+197,COP26,2021,no,,,,,,,,,,Same topic as row 166; counted there.
+198,COP26,2021,no,,,,,,,,,,Same topic as row 166; counted there.
+199,COP26,2021,no,,,,,,,,,,Same topic as row 166; counted there.
+200,COP26,2021,no,,,,,,,,,,Same topic as row 166; counted there.
+201,COP26,2021,no,,,,,,,,,,Same topic as row 166; counted there.
+202,COP26,2021,no,,,,,,,,,,Same topic as row 166; counted there.
+203,COP26,2021,no,,,,,,,,,,Same topic as row 166; counted there.
+204,COP26,2021,no,,,,,,,,,,Same topic as row 166; counted there.
+205,COP26,2021,yes,pledge (realized),,10000000000,total,2021,no,no,no,GCF,
+206,COP26,2021,yes,pledge (realized),,605300000,total,2021,no,no,no,Least Developed Countries Fund/GEF,
+207,COP26,2021,no,,,,,,,,,,
+208,COP27,2022,yes,total gap,,4 trillion,yearly,2030,no,no,no,,Also states that a global low-carbon transition needs at least USD 4 to 6 trillion per year.
+209,COP27,2022,yes,total gap,,5.8-5.9 trillion,total,2030,no,no,no,,
+210,COP27,2022,no,,,,,,,,,,Repeats row 209; counted there.
+211,COP27,2022,no,,,,,,,,,,Repeats row 214; counted there.
+212,COP27,2022,no,,,,,,,,,,"Figures given, but not a pledge or goal."
+213,COP27,2022,no,,,,,,,,,,The 2022 Least Developed Countries Fund pledge is counted in row 216.
+214,COP27,2022,yes,pledge (total),,100000000000,yearly,2020,no,no,no,,The USD 100 billion goal is unchanged; 2020 has passed and the goal is extended to 2025.
+215,COP27,2022,no,,,,,,,,,,Repeats row 214; counted there.
+216,COP27,2022,yes,pledge (total),,317200000,total,2022,no,no,no,"Adaptation Fund, Least Developed Countries Fund, Special Climate Change Fund",
+217,COP27,2022,yes,pledge (realized),,5300000000,total,2022,no,no,no,GEF,
+218,COP27,2022,no,,,,,,,,,,Repeats row 214; counted there.
+219,COP27,2022,no,,,,,,,,,,Repeats row 214; counted there.
+220,COP27,2022,no,,,,,,,,,,Repeats row 214; counted there.
+221,COP27,2022,no,,,,,,,,,,Repeats row 214; counted there.
+222,COP27,2022,yes,flows,,40100000000,yearly,2019-2020,no,no,no,,Only flows from developed to developing countries were counted.
+223,COP27,2022,no,,,,,,,,,,Repeats row 214; counted there.
+224,COP27,2022,yes,flows,,134200000000,total,2019-2020,no,no,no,,
+225,COP27,2022,no,,,,,,,,,,Part of the total in row 224; counted there.
+226,COP27,2022,no,,,,,,,,,,Part of the total in row 224; counted there.
+227,COP27,2022,no,,,,,,,,,,Part of the total in row 224; counted there.
+228,COP27,2022,no,,,,,,,,,,Part of the total in row 224; counted there.
+229,COP27,2022,no,,,,,,,,,,Part of the total in row 224; counted there.
+230,COP27,2022,no,,,,,,,,,,Repeats row 224; counted there.
+231,COP27,2022,no,,,,,,,,,,Repeats row 222; counted there.
+232,COP27,2022,no,,,,,,,,,,Part of the total in row 222; counted there.
+233,COP27,2022,no,,,,,,,,,,Part of the total in row 222; counted there.
+234,COP27,2022,no,,,,,,,,,,Part of the total in row 222; counted there.
+235,COP27,2022,yes,pledge (realized),,3200000000,yearly,2019-2020,no,no,no,"UNFCCC funds and multilateral climate funds; GEF Council, the GCF Board and the Clean Technology Fund",
+236,COP27,2022,no,,,,,,,,,,Repeats row 235; counted there.
+237,COP27,2022,yes,pledge (realized),,5300000000,total,2022,no,no,no,GEF,
+238,COP27,2022,no,,,,,,,,,,Repeats row 237; counted there.
+239,COP27,2022,no,,,,,,,,,,Repeats row 237; counted there.
+240,COP27,2022,yes,flows,,45900000000,yearly,2019-2020,no,no,no,MDBs,Reported by multilateral development banks; not a named fund.
+241,COP27,2022,no,,,,,,,,,,Repeats row 240; counted there.
+242,COP27,2022,no,,,,,,,,,,Repeats row 240; counted there.
+243,COP27,2022,yes,flows,,13800000000,yearly,2019-2020,no,no,no,,
+244,COP27,2022,no,,,,,,,,,,Repeats row 243; counted there.
+245,COP27,2022,no,,,,,,,,,,Same topic as row 243; counted there.
+246,COP27,2022,yes,flows,,2200000000,yearly,2020,no,no,no,,
+247,COP27,2022,no,,,,,,,,,,Part of the total in row 243; counted there.
+248,COP27,2022,no,,,,,,,,,,Part of the total in row 240; counted there.
+249,COP27,2022,no,,,,,,,,,,Repeats row 214; counted there.
+250,COP27,2022,no,,,,,,,,,,Part of the total in row 240; counted there.
+251,COP27,2022,no,,,,,,,,,,Part of the total in row 240; counted there.
+252,COP27,2022,no,,,,,,,,,,Same topic as row 240; counted there.
+253,COP27,2022,no,,,,,,,,,,Same topic as row 240; counted there.
+254,COP27,2022,no,,,,,,,,,,Same topic as row 240; counted there.
+255,COP27,2022,no,,,,,,,,,,Same topic as row 240; counted there.
+256,COP27,2022,no,,,,,,,,,,Part of the total in row 240; counted there.
+257,COP27,2022,no,,,,,,,,,,Part of the total in row 240; counted there.
+258,COP27,2022,yes,flows,,66800000000,total,2016-2020,no,no,no,,
+259,COP27,2022,yes,flows,,803000000000,total,2019-2020,no,no,no,,
+260,COP27,2022,yes,pledge (realized),,11300000000,total,2022,no,no,no,GCF,
+261,COP27,2022,no,,,,,,,,,,The GEF replenishment (USD 5.3 billion) is counted in row 217.
+262,COP27,2022,no,,,,,,,,,,
+263,COP28,2023,yes,pledge (total),,661000000,total,2023,no,no,no,loss and damage fund / Santiago network,
+264,COP28,2023,no,,,,,,,,,,Same topic as row 263; counted there.
+265,COP28,2023,yes,pledge (total),,100000000000,yearly,"2020, extended to 2025",no,no,no,,
+266,COP28,2023,no,,,,,,,,,,Repeats row 265; counted there.
+267,COP28,2023,no,,,,,,,,,,Repeats row 265; counted there.
+268,COP28,2023,no,,,,,,,,,,Repeats row 265; counted there.
+269,COP28,2023,no,,,,,,,,,,
+270,COP28,2023,no,,,,,,,,,,
+271,COP28,2023,no,,,,,,,,,,Repeats row 265; counted there.
+272,COP28,2023,yes,pledge (realized),,13500000000,total,2023,no,no,no,GCF,
+273,COP28,2023,yes,pledge (total),,12833000000,total,2023,no,no,no,GCF,
+274,COP28,2023,yes,pledge (total),,179060000,total,2023,no,no,no,Least Developed Countries Fund and the Special Climate Change Fund,Two funds given as one total.
+275,COP29,2024,yes,pledge (total),,100000000000,yearly,"2020, extended to 2025",no,no,no,,The USD 100 billion goal continues.
+276,COP29,2024,no,,,,,,,,,,Repeats row 275; counted there.
+277,COP29,2024,no,,,,,,,,,,Repeats row 275; counted there.
+278,COP29,2024,yes,flows,,1.3 trillion,yearly,2021-2022,no,no,no,,
+279,COP29,2024,yes,total gap,,455-584 billion,yearly,2030,no,no,no,,
+280,COP29,2024,yes,pledge (realized),,15900000000,total,2024,no,no,no,GCF,
+281,COP29,2024,yes,pledge (total),,50000000000,total,2030,no,no,no,GCF,
+282,COP29,2024,yes,pledge (realized),,407190000,total,2024,no,no,no,"Least Developed Countries Fund, Special Climate Change Fund - GEF",
+283,COP29,2024,yes,pledge (total),,731150000,total,2024,no,no,no,loss and damage fund,The draft had no amount (USD [x] million); coded from the final decision.
+284,COP29,2024,no,,,,,,,,,,
+285,COP30,2025,yes,pledge (realized),,60300000,total,2025,no,no,no,Least Developed Countries Fund,Also mentions USD 320 million approved by the Green Climate Fund.
+286,COP30,2025,no,,,,,,,,,,Repeats row 285; counted there.
+287,COP30,2025,yes,pledge (total),,100000000000,yearly,"2020, extended to 2025",no,no,no,,The USD 100 billion goal continues.
+288,COP30,2025,no,,,,,,,,,,Repeats row 287; counted there.
+289,COP30,2025,no,,,,,,,,,,Repeats row 287; counted there.
+290,COP30,2025,yes,pledge (realized),,19300000000,total,2025,no,no,no,GCF,
+291,COP30,2025,yes,pledge (total),,817010000,total,2025,no,no,no,loss and damage fund,
