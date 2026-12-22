@@ -41,11 +41,11 @@ Packages: tidyverse, pdftools.
   - `note`: marks the COP 30 drafts and the 11 reports of decisions adopted under the Kyoto Protocol at COP sessions from 2005 to 2011.
 - `outputs/usd_sentences_unfccc.csv`: the 291 sentences that contain "USD", each with the sentence before and after it (`sentence_context`). They link to the metadata by `report_id`.
 - `data/usd_coding_unfccc.csv`: our manual coding, one row per USD sentence, linked by `row_id`.
-  - `relevant`: whether the sentence links USD to a funding gap, pledge or financial flow. 98 of the 291 do. Repeats of a figure, and further passages on the same topic, were generally counted once. The note then names the row that was counted.
-  - `category`: `pledge (total)`, `pledge (realized)`, `flows`, `total gap` or `other` (described in `category_other`).
-  - `amount_usd`: the amount as coded. Where a passage gives several figures, this can be their average, midpoint or sum. Ranges and a few large amounts are written as text.
-  - `yearly` (`yearly`, `total` or `other`) and `reference_year`, which does not always match the year of the decision.
-  - `fund_name`, `subsidies`, `policy_instrument` (linked to a specific policy instrument) and `financial_pressure` (linked to an effort to reduce broader financial pressures).
+  - `relevant`: whether the sentence links USD to a funding gap, pledge, or financial flow. 98 of the 291 do. Repeats of a figure, and further passages on the same topic, were generally counted once. The note then names the row that was counted.
+  - `category`: `pledge (total)`, `pledge (realized)`, `flows`, `total gap`, or `other` (described in `category_other`).
+  - `amount_usd`: the amount as coded. Where a passage gives several figures, this can be their average, midpoint, or sum. Ranges and a few large amounts are written as text.
+  - `yearly` (`yearly`, `total`, or `other`) and `reference_year`, which does not always match the year of the decision.
+  - `fund_name`, `subsidies`, `policy_instrument` (linked to a specific policy instrument), and `financial_pressure` (linked to an effort to reduce broader financial pressures).
   - `note`: our coding notes, edited for clarity, where we made one.
 - `outputs/usd_sentences_coded_unfccc.csv`: the 291 sentences with their codes, from step 2.
 
@@ -53,12 +53,12 @@ The search term is "USD". Most reports before 2004 write "US$" instead, so amoun
 
 How the sentences were coded:
 
-- Most were coded in February and March 2025. The codes were matched to the final sentences by their text.
+- We coded most sentences in February and March 2025, and matched the codes to the final sentences by their text.
 - Seven COP 30 sentences and two COP 17 sentences entered the corpus later. We coded them in December 2026, when we prepared this release.
-- One COP 29 sentence was recoded because its draft had no amount (row 283).
-- Five amounts (rows 171, 224, 243, 259 and 274) and four `yearly` labels (rows 85, 118, 124 and 237) were corrected to match the text.
+- We recoded one COP 29 sentence because its draft had no amount (row 283).
+- We corrected five amounts (rows 171, 224, 243, 259, and 274) and four `yearly` labels (rows 85, 118, 124, and 237) to match the text.
 - Row 188 is an investment figure, so it is no longer coded as a subsidy.
-- Two COP 21 sentences first marked as linked to a policy instrument were recoded to "no".
+- We recoded two COP 21 sentences, first marked as linked to a policy instrument, to "no".
 - None of the seven USD sentences from the Kyoto Protocol reports is among the 98.
 
 The decision reports are UNFCCC documents and are not redistributed here. The metadata links to each one.
@@ -69,4 +69,4 @@ Please cite the paper: Löfqvist et al., "Beyond the funding gap: enabling trans
 
 ## License
 
-Code, coding and outputs: CC BY 4.0. Quoted decision text is from the UNFCCC.
+Code, coding, and outputs: CC BY 4.0. Quoted decision text is from the UNFCCC.
