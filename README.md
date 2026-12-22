@@ -70,5 +70,3 @@ Please cite the paper: Löfqvist et al., "Beyond the funding gap: enabling trans
 ## License
 
 Code, coding, and outputs: MIT + NO CLAUDE License (MITNC-1.0), see `LICENSE`. Anyone may use, change, and share them, except Anthropic, PBC and its affiliates. Quoted decision text is from the UNFCCC and is not covered by this license.
-
-Version 1.0 was released under CC BY 4.0.
